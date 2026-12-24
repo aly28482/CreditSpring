@@ -1,0 +1,75 @@
+
+# =========================
+# PYTHON / FLASK BACKEND
+# =========================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# =========================
+# ENVIRONMENT VARIABLES
+# =========================
+.env
+.env.*
+!.env.example
+
+# =========================
+# REACT / NODE FRONTEND
+# =========================
+node_modules/
+dist/
+build/
+.next/
+.npm/
+coverage/
+
+# =========================
+# DATABASES / USER DATA
+# =========================
+*.db
+*.sqlite
+*.sqlite3
+instance/
+uploads/
+user_uploads/
+
+# =========================
+# LOGS
+# =========================
+*.log
+logs/
+
+# =========================
+# EDITORS
+# =========================
+.vscode/
+.idea/
+*.swp
+
+# =========================
+# OPERATING SYSTEM
+# =========================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# =========================
+# TEMPORARY FILES
+# =========================
+*.tmp
+*.bak
+*.temp
+.cache/
+
+# Email login (never commit)
+mail.json
