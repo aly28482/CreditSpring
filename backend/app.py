@@ -3,7 +3,11 @@ from flask import Flask, request, jsonify
 from credit_engine import generate_plan
 from reminders import CONFIG, due_soon, send
 
-app = Flask(__name__)
+app = Flask(__name__, static_folder="../frontend/dist", static_url_path="")
+
+@app.get("/")
+def home():
+    return app.send_static_file("index.html")
 
 def db(sql, args=()):
     con = sqlite3.connect("creditspring.db")
